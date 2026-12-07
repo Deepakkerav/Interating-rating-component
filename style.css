@@ -1,0 +1,94 @@
+@import url(https://fonts.google.com/specimen/Overpass);
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root {
+  --Orange: hsl(25, 97%, 53%);
+  --white: hsl(0, 100%, 100%);
+  --grey1: hsl(216, 12%, 8%);
+  --grey2: hsl(213, 19%, 18%);
+  --grey3: hsl(217, 12%, 63%);
+}
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content:center;
+  align-items: center;
+  height: 90dvh;
+  font-family: 'Overpass',sans-serif;
+ 
+  color: wheat;
+  background-color: var(--grey1);
+}
+main{
+  width:min(25rem,90%);
+  background: linear-gradient(#262e38, #1a2029);
+  padding:2rem;
+  border-radius: 1rem; 
+}
+ul{
+  list-style-type: none;
+}
+.Star{
+  padding: 1rem;
+  background-color:hsl(217deg 21.67% 23.49%);
+  border-radius: 100%;
+}
+h1{
+  margin-block: 1rem;
+  font-size: clamp(2rem,5vw,2.5rem);
+}
+p{
+  line-height: 1.2rem;
+}
+.numbers{
+ display: flex;
+ justify-content: space-around;
+ margin-block: 1rem;
+}
+.numbers > li{
+  padding: 1rem 1.3rem;
+  background-color:hsl(217deg 21.67% 23.49%);
+  border-radius:90%;
+  cursor: pointer;
+}
+button{
+  height: 3rem;
+  width: 100%;
+  text-align: center;
+  cursor: pointer;
+  background-color: var(--Orange);
+  border-radius: 2rem;
+  outline: none;
+  border: 1px solid var(--grey3);
+  a{
+    text-decoration: none;
+    color:var(--grey1);
+    font-size: large;
+    font-weight:bolder;
+  }
+}
+button:hover{
+background-color: var(--white);
+}
+li:hover{
+  background-color:var(--white);
+  color:var(--grey1);
+}
+.rating{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  .show{
+    display: none;
+    margin-block-start: 1rem;
+     padding: .5rem;
+     background-color: var(--grey3);
+     border-radius:1rem;
+     color: red;
+
+  }
+}
